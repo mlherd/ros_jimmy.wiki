@@ -20,11 +20,12 @@ Welcome to the ros_jimmy package wiki!
 1. cd catkin_ws/src
 2. download the git repository
 3. cd ..
-4. catkin_make
-5. make sure no error messages
-6. open a terminal and type
-7. cd catkin_ws
-8. source devel/setup.bash
+4. source devel/setup.bash
+5. catkin_make
+6. make sure there are no error messages
+7. open a terminal and type
+8. cd catkin_ws
+9. source devel/setup.bash
 
 # Testing
 1. roslaunch jimmy jimmy.launch
