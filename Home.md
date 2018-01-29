@@ -27,6 +27,6 @@ Welcome to the ros_jimmy package wiki!
 8. source devel/setup.bash
 
 # Testing
-1- roslaunch jimmy jimmy.launch
-2- make sure there are no error messages. If there are yellow and red colored lines run the lunch file again.
-3- Select an option. Make sure you are in the keyboard window when you select an option.
+1. roslaunch jimmy jimmy.launch
+2. make sure there are no error messages. If there are yellow and red colored lines run the lunch file again.
+3. Select an option. Make sure you are in the keyboard window when you select an option.
