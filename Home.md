@@ -34,5 +34,5 @@ Welcome to the ros_jimmy package wiki!
 
 # Topics
 1. /play_motion ([std_msgs/String](http://docs.ros.org/api/std_msgs/html/msg/String.html))
-   Motion file name. For example:
-     - rostopic pub -1 /play_motion std_msgs/String stand
+* Motion file name. For example:
+* rostopic pub -1 /play_motion std_msgs/String stand
