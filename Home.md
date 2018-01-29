@@ -33,6 +33,7 @@ Welcome to the ros_jimmy package wiki!
 3. Select an option. Make sure you are in the keyboard window when you select an option.
 
 # Topics
+## Subscribed Topics
 1. /play_motion ([std_msgs/String](http://docs.ros.org/api/std_msgs/html/msg/String.html))
-* Motion file name. For example:
-* rostopic pub -1 /play_motion std_msgs/String stand
+    * Motion file name. For example:
+    * rostopic pub -1 /play_motion std_msgs/String stand
