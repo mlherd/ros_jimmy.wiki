@@ -5,6 +5,7 @@ Welcome to the ros_jimmy package wiki!
 - The robot description files are from [ros_hros5](https://github.com/Interbotix/ros_hros5).
 - The Interbotix HROS5-Framework **is not** required for this package.
 - Instead of ArbotixPro controller board that comes with the robot, USB2Dynamixel adaptor is used in this project.
+- RME (Robot Motion Editor) is replaced with Motion Creator V1.0. In this package, the Motion Creator node is used to create nodes frame by frame. It does the same work as RME and saves motion data in separate text (.txt) files.
 
 # Hardware:
 - USB2Dynamixel
