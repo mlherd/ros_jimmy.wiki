@@ -2,6 +2,8 @@ Welcome to the ros_jimmy package wiki!
 ![](https://github.com/mlherd/ros_jimmy/blob/master/images/menu.png)
 ![](http://www.technocrazed.com/wp-content/uploads/2014/06/Jimmy-Intels-Open-Source-3D-Printable-Robot-1.jpg)
 
+I used robot description files from [ros_hros5](https://github.com/Interbotix/ros_hros5).
+
 # Hardware:
 - USB2Dynamixel
 - Powerhub
@@ -37,3 +39,4 @@ Welcome to the ros_jimmy package wiki!
 1. /play_motion ([std_msgs/String](http://docs.ros.org/api/std_msgs/html/msg/String.html))
     * Motion file name. For example:
     * rostopic pub -1 /play_motion std_msgs/String stand
+
