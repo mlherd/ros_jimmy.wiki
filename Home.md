@@ -2,7 +2,8 @@ Welcome to the ros_jimmy package wiki!
 ![](https://github.com/mlherd/ros_jimmy/blob/master/images/menu.png)
 ![](http://www.technocrazed.com/wp-content/uploads/2014/06/Jimmy-Intels-Open-Source-3D-Printable-Robot-1.jpg)
 
-I used robot description files from [ros_hros5](https://github.com/Interbotix/ros_hros5).
+- I used robot description files from [ros_hros5](https://github.com/Interbotix/ros_hros5).
+- The Interbotix HROS5-Framework **is not ** required for this package.
 
 # Hardware:
 - USB2Dynamixel
