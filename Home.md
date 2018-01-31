@@ -3,6 +3,9 @@ Welcome to the ros_jimmy package wiki!
 ![](http://www.technocrazed.com/wp-content/uploads/2014/06/Jimmy-Intels-Open-Source-3D-Printable-Robot-1.jpg)
 ![-](https://github.com/mlherd/ros_jimmy/blob/master/images/rviz.png)
 
+# Project Status
+- Currently working on mapping joint states and motor states.
+
 - The robot description files are from [ros_hros5](https://github.com/Interbotix/ros_hros5).
 - The Interbotix HROS5-Framework **is not** required for this package.
 - Instead of ArbotixPro controller board that comes with the robot, USB2Dynamixel adaptor is used in this project.
