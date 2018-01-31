@@ -6,6 +6,8 @@ Welcome to the ros_jimmy package wiki!
 # Project Status
 - Currently working on mapping joint states and motor states.
 
+# What is new? and What is different from the other packages?
+
 - The robot description files are from [ros_hros5](https://github.com/Interbotix/ros_hros5).
 - The Interbotix HROS5-Framework **is not** required for this package.
 - Instead of ArbotixPro controller board that comes with the robot, USB2Dynamixel adaptor is used in this project.
