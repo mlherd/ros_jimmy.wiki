@@ -49,3 +49,5 @@ Welcome to the ros_jimmy package wiki!
     * Motion file name. For example:
     * rostopic pub -1 /play_motion std_msgs/String stand
 
+# Videos
+
