@@ -43,7 +43,7 @@ Welcome to the ros_jimmy package wiki!
 1. git clone https://github.com/mikeferguson/pocketsphinx
 2. cd catkin_ws
 3. catkin_make 
-4. roslaunch pocketsphinx robocub.launch
+4. roslaunch pocketsphinx robocup.launch
 5. If it complains about the queue size, add queue_size = 10 to the publisher in recorder.py
 6. If it complains about Gstreamer, install Gstreamer plugin.
 7. apt-get install gstreamer0.10-gconf
