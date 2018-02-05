@@ -39,16 +39,16 @@ Welcome to the ros_jimmy package wiki!
 9. source devel/setup.bash
 
 # Voice Recognition Test
-1. sudo apt-get install ros-indigo-pocketsphinx
-2. roslaunch pocketsphinx robocub.launch
-3. If it complains about the queue size, add queue_size = 10 to the publisher in recorder.py
-4. If it complains about Gstreamer, install Gstreamer plugin.
-5. apt-get install gstreamer0.10-gconf
-6. rostopic echo output
-7. rosservice call /recognizer/start
 
-rosservice call /recognizer/start
-
+1. git clone https://github.com/mikeferguson/pocketsphinx
+2. cd catkin_ws
+3. catkin_make 
+4. roslaunch pocketsphinx robocub.launch
+5. If it complains about the queue size, add queue_size = 10 to the publisher in recorder.py
+6. If it complains about Gstreamer, install Gstreamer plugin.
+7. apt-get install gstreamer0.10-gconf
+8. rostopic echo output
+9. rosservice call /recognizer/start 
 
 # Testing
 1. roslaunch jimmy jimmy.launch
