@@ -43,12 +43,26 @@ Welcome to the ros_jimmy package wiki!
 1. git clone https://github.com/mikeferguson/pocketsphinx
 2. cd catkin_ws
 3. catkin_make 
-4. roslaunch pocketsphinx robocup.launch
+4. roslaunch pocketsphinx robocup_r1.launch
 5. If it complains about the queue size, add queue_size = 10 to the publisher in recorder.py
 6. If it complains about Gstreamer, install Gstreamer plugin.
 7. apt-get install gstreamer0.10-gconf
 8. rostopic echo output
 9. rosservice call /recognizer/start 
+
+# RosSerial_Arduino Test
+
+* Useful Tutorials: http://wiki.ros.org/rosserial_arduino/Tutorials/Arduino%20IDE%20Setup
+1. git clone https://github.com/ros-drivers/rosserial.git
+2. cd catkin_ws
+3. catkin_make 
+4. Install Arduino IDE
+5. go to your Arduino library directory under sketchbook directory
+6. cd home/sketchbook/libraries
+7. Upload Arduino Sketch called ServiceServer.ino to your Arduino by using Arduino IDE
+8. rosrun rosserial_python serial_node.py _port:=/dev/ttyACM0 _baud:=57600
+9. rosservice call /mouth "Talk"
+10. rosservice call /mouth "StopTalk"
 
 # Testing
 1. roslaunch jimmy jimmy.launch
