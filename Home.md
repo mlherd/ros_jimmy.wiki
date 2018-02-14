@@ -105,8 +105,8 @@ Dialogflow API is used for human-robot conversation.
 
 # Services
 1. /mouth
-    * rosservice call mouth "Talk"
-    * rosservice call mouth "StopTalk"
+    * rosservice call /mouth "Talk"
+    * rosservice call /mouth "StopTalk"
 
 # Videos
 
