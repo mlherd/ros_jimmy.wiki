@@ -114,8 +114,8 @@ Dialogflow API is used for human-robot conversation.
 " target="_blank"><img src="http://img.youtube.com/vi/t_iOqe46sC8/0.jpg" 
 alt="Jimmy" width="480" height="240" border="5" /></a>
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=t_iOqe46sC8
-" target="_blank"><img src="http://img.youtube.com/vi/t_iOqe46sC8/0.jpg" 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=LGc_AFdJzGc
+" target="_blank"><img src="http://img.youtube.com/vi/LGc_AFdJzGc/0.jpg" 
 alt="Jimmy" width="480" height="240" border="5" /></a>
 
 
