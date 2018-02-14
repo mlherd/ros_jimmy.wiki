@@ -61,5 +61,10 @@ Welcome to the ros_jimmy package wiki!
     * Motion file name. For example:
     * rostopic pub -1 /play_motion std_msgs/String stand
 
+# Services
+1. /mouth
+    * rosservice call mouth "Talk"
+    * rosservice call mouth "StopTalk"
+
 # Videos
 
