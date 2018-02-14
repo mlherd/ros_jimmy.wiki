@@ -110,14 +110,14 @@ Dialogflow API is used for human-robot conversation.
 
 # Videos
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=t_iOqe46sC8
-" target="_blank"><img src="http://img.youtube.com/vi/t_iOqe46sC8/0.jpg" 
-alt="Jimmy" width="480" height="240" border="5" /></a>
-
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=t_iOqe46sC8
-" target="_blank"><img src="http://img.youtube.com/vi/t_iOqe46sC8/0.jpg" 
-alt="Jimmy" width="480" height="240" border="5" /></a>
-
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=L7sKPfCoHo8
 " target="_blank"><img src="http://img.youtube.com/vi/L7sKPfCoHo8/0.jpg" 
+alt="Jimmy" width="480" height="240" border="5" /></a>
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=t_iOqe46sC8
+" target="_blank"><img src="http://img.youtube.com/vi/t_iOqe46sC8/0.jpg" 
+alt="Jimmy" width="480" height="240" border="5" /></a>
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=t_iOqe46sC8
+" target="_blank"><img src="http://img.youtube.com/vi/t_iOqe46sC8/0.jpg" 
 alt="Jimmy" width="480" height="240" border="5" /></a>
