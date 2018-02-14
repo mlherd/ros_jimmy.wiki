@@ -59,7 +59,17 @@ CMUSphinx is used for offline speech recognition.
 13. download and copy .lm and .dic files to your directory
 14. update your parameters in your launch file
 
-# RosSerial_Arduino Test
+# Online Speech Recognition
+
+Google Cloud Speech API is used for speech recognition.
+1. More Details Coming Soon
+
+# Online Speech Synthesis
+
+Amazon Polly API is used for speech synthesis.
+1. More Details Coming Soon
+
+# Rosserial_Arduino
 
 * Useful Tutorials: http://wiki.ros.org/rosserial_arduino/Tutorials/Arduino%20IDE%20Setup
 1. git clone https://github.com/ros-drivers/rosserial.git
@@ -73,10 +83,14 @@ CMUSphinx is used for offline speech recognition.
 9. rosservice call /mouth "Talk"
 10. rosservice call /mouth "StopTalk"
 
-# Testing Motion Player and Saver
+# Using Motion Player and Motion Saver
 1. roslaunch jimmy jimmy.launch
 2. make sure there are no error messages. If there are yellow and red colored lines run the lunch file again.
 3. Select an option. Make sure you are in the keyboard window when you select an option.
+
+# RVIZ
+1. Coming Soon
+
 
 # Topics
 ## Subscribed Topics
