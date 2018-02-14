@@ -64,9 +64,14 @@ CMUSphinx is used for offline speech recognition.
 Google Cloud Speech API is used for speech recognition.
 1. More Details Coming Soon
 
-# Online Speech Synthesis
+# Speech Synthesis (Text to Speech)
 
 Amazon Polly API is used for speech synthesis.
+1. More Details Coming Soon
+
+# System/User Directed Dialogs
+
+Dialogflow API is used for human-robot conversation.
 1. More Details Coming Soon
 
 # Rosserial_Arduino
