@@ -49,6 +49,11 @@ Welcome to the ros_jimmy package wiki!
 7. apt-get install gstreamer0.10-gconf
 8. rostopic echo output
 9. rosservice call /recognizer/start 
+10. create your own dictionary with lmtool
+11. http://www.speech.cs.cmu.edu/tools/lmtool-new.html
+12. Create a text.txt file that has a list of the words you want to recognize. Upload it to the website.
+13. download and copy .lm and .dic files to your directory
+14. update your parameters in your launch file
 
 # RosSerial_Arduino Test
 
