@@ -38,7 +38,9 @@ Welcome to the ros_jimmy package wiki!
 8. cd catkin_ws
 9. source devel/setup.bash
 
-# Voice Recognition Test
+# Offline-Voice Recognition
+
+CMUSphinx is used for offline speech recognition.
 
 1. git clone https://github.com/mikeferguson/pocketsphinx
 2. cd catkin_ws
