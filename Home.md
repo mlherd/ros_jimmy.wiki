@@ -7,6 +7,7 @@ Welcome to the ros_jimmy package wiki!
 - Currently working on mapping joint states and motor states.
 - Speech Recognition and synthesis
 - Adding blinking light mouth to the robot
+- MoveIt Integration
 
 # What is new? and What is different from the other packages?
 
