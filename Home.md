@@ -32,7 +32,7 @@ Welcome to the ros_jimmy package wiki!
 - Make sure id numbers and servo limits (min, max) are same as in the motor.yaml
 - http://wiki.ros.org/dynamixel_controllers
 
-# Install Steps:
+# Installation Steps:
 1. cd catkin_ws/src
 2. download the git repository
 3. cd ..
