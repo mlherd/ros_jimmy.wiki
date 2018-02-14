@@ -43,7 +43,7 @@ Welcome to the ros_jimmy package wiki!
 8. cd catkin_ws
 9. source devel/setup.bash
 
-# Offline-Voice Recognition
+# Offline Trigger Phrase Recognition
 
 CMUSphinx is used for offline speech recognition.
 
